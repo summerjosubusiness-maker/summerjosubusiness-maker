@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+I'm currently working on some private projects, that include, game development, business marketing and academical.
+Currently graduating chemestry in UFSC.
+A fun fact about me is that i'm a cat owner and a vegetarian #govegan
+
 <!--
 **summerjosubusiness-maker/summerjosubusiness-maker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
